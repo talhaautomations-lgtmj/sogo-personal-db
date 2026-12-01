@@ -1,5 +1,16 @@
 [
   {
+    "name": "SOGO wolf Hoodie",
+    "category": "Hoodies & Sweatshirts",
+    "price": "PKR 3000",
+    "sizes": "S, M, L, XL",
+    "mainImg": "https://i.postimg.cc/1tDsp5Dj/IMG-20261201-WA6433.jpg",
+    "extraImgs": [
+      "https://i.postimg.cc/FsrNLvz3/IMG-20261201-WA2068.jpg"
+    ],
+    "desc": "SOGO Hoodie, Wolf Hoodie, Oversized Hoodie"
+  },
+  {
     "name": "Aston martin hoodiea (POD)",
     "category": "Hoodies & Sweatshirts",
     "price": "PKR 2700",
